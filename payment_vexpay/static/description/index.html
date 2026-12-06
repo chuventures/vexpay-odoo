@@ -1,0 +1,54 @@
+<section style="max-width: 880px; margin: 0 auto; padding: 32px 16px; font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #1f1d2b; line-height: 1.55;">
+
+  <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+    <img src="icon.png" alt="VEX Pay" width="64" height="64" style="border-radius: 14px;"/>
+    <div>
+      <h1 style="margin: 0; font-size: 28px; color: #1f1d2b;">VEX Pay payment provider</h1>
+      <p style="margin: 4px 0 0; color: #5b5870;">Get paid in bolívares and USDT from invoices, sales orders and your Odoo shop.</p>
+    </div>
+  </div>
+
+  <p style="font-size: 16px;">
+    <a href="https://vexpay.app" target="_blank" rel="noopener" style="color: #6c5ceb;">VEX Pay</a>
+    is a payment platform for businesses in Venezuela. Your customers pay in bolívares (Pago Móvil and other
+    local methods) or in USDT on VEX Pay's hosted checkout, and Odoo records the payment on the order or
+    invoice by itself. No card data or bank details ever pass through your Odoo.
+  </p>
+
+  <p style="background: #f3f1ff; border-left: 4px solid #6c5ceb; padding: 10px 14px; border-radius: 6px;">
+    Beta. Try it with a VEX Pay test API key before taking live payments.
+  </p>
+
+  <h2 style="font-size: 20px; margin-top: 32px;">What it does</h2>
+  <ul style="padding-left: 20px;">
+    <li><strong>Invoices:</strong> the customer clicks <em>Pay now</em> in the customer portal, pays on VEX Pay, and the invoice is marked paid.</li>
+    <li><strong>Sales orders and payment links:</strong> send a quotation or an Odoo payment link; VEX Pay collects it and Odoo confirms the order.</li>
+    <li><strong>eCommerce:</strong> VEX Pay appears as a payment method at checkout.</li>
+    <li><strong>Payments stay in sync:</strong> signed webhooks update each transaction, and a background check every 10 minutes catches any webhook that never arrived.</li>
+    <li><strong>Test and live keys:</strong> switch between test mode and live payments from the provider form.</li>
+  </ul>
+
+  <h2 style="font-size: 20px; margin-top: 32px;">Requirements</h2>
+  <ul style="padding-left: 20px;">
+    <li>Odoo 18.0, 19.0 or 20.0, Community or Enterprise, on Odoo.sh or self-hosted.</li>
+    <li>A VEX Pay account with an API key (sign up at <a href="https://vexpay.app" target="_blank" rel="noopener" style="color: #6c5ceb;">vexpay.app</a>).</li>
+    <li>Your Odoo must be reachable from the internet over HTTPS so VEX Pay can send payment updates.</li>
+  </ul>
+  <p style="color: #5b5870;">Odoo Online does not allow third-party modules. On Odoo Online, use VEX Pay payment links instead.</p>
+
+  <h2 style="font-size: 20px; margin-top: 32px;">Setup</h2>
+  <ol style="padding-left: 20px;">
+    <li>Install the module from <em>Apps</em> (search for <em>VEX Pay</em>).</li>
+    <li>Go to <em>Invoicing / Accounting &gt; Configuration &gt; Payment Providers</em> and open <strong>VEX Pay</strong>.</li>
+    <li>Paste your test API key, set the state to <em>Test Mode</em> and save. The webhook is registered for you.</li>
+    <li>Make a test payment from an invoice. When it works, paste your live API key and set the state to <em>Enabled</em>.</li>
+  </ol>
+
+  <h2 style="font-size: 20px; margin-top: 32px;">Learn more</h2>
+  <ul style="padding-left: 20px;">
+    <li>Step-by-step guide: <a href="https://docs.vexpay.app/odoo" target="_blank" rel="noopener" style="color: #6c5ceb;">docs.vexpay.app/odoo</a></li>
+    <li>Why VEX Pay for Odoo: <a href="https://vexpay.app/odoo-venezuela" target="_blank" rel="noopener" style="color: #6c5ceb;">vexpay.app/odoo-venezuela</a></li>
+    <li>Support: <a href="mailto:hi@vexpay.app" style="color: #6c5ceb;">hi@vexpay.app</a></li>
+  </ul>
+
+</section>
