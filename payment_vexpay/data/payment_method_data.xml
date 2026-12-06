@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+
+    <!-- One method in Odoo: the customer picks Pago Móvil, débito inmediato, card, USDT or COP on
+         VEX Pay's hosted checkout, among the methods the merchant enabled there. Odoo 20 ties each
+         method to its provider. -->
+    <record id="payment_method_vexpay" model="payment.method">
+        <field name="name">VEX Pay</field>
+        <field name="code">vexpay</field>
+        <field name="sequence">10</field>
+        <field name="provider_id" ref="payment_provider_vexpay"/>
+        <field name="image" type="bytes" file="payment_vexpay/static/description/icon.png"/>
+        <field name="support_tokenization">False</field>
+        <field name="support_refund">full_only</field>
+        <field name="supported_currency_ids" eval="[Command.set([ref('base.USD'), ref('base.VES')])]"/>
+    </record>
+
+</odoo>
