@@ -1,0 +1,167 @@
+# Spanish translation of payment_vexpay (VEX Pay payment provider for Odoo).
+# Copy rules: tú, never name a bank or payment processor, never promise instant settlement.
+msgid ""
+msgstr ""
+"Project-Id-Version: payment_vexpay 1.0.2\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: payment_vexpay
+#: model:ir.model.fields,field_description:payment_vexpay.field_payment_provider__vexpay_test_api_key
+msgid "VEX Pay test key"
+msgstr "Clave de prueba de VEX Pay"
+
+#. module: payment_vexpay
+#: model:ir.model.fields,field_description:payment_vexpay.field_payment_provider__vexpay_live_api_key
+msgid "VEX Pay live key"
+msgstr "Clave live de VEX Pay"
+
+#. module: payment_vexpay
+#: model:ir.model.fields,help:payment_vexpay.field_payment_provider__vexpay_test_api_key
+msgid "Used while the provider is in Test mode."
+msgstr "Se usa mientras el proveedor está en modo de prueba."
+
+#. module: payment_vexpay
+#: model:ir.model.fields,help:payment_vexpay.field_payment_provider__vexpay_live_api_key
+msgid "Used once the provider is Enabled."
+msgstr "Se usa cuando el proveedor está activo con cobros reales."
+
+#. module: payment_vexpay
+#: model:ir.model.fields,field_description:payment_vexpay.field_payment_provider__vexpay_webhook_status
+msgid "VEX Pay notifications"
+msgstr "Notificaciones de VEX Pay"
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/payment_provider.py:0
+msgid "The VEX Pay key is not valid."
+msgstr "La clave de VEX Pay no es válida"
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/payment_provider.py:0
+msgid "Add your VEX Pay live key before turning the provider on."
+msgstr "Agrega tu clave live de VEX Pay antes de activar el proveedor."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/payment_provider.py:0
+msgid "Add your VEX Pay test key before turning the provider on."
+msgstr "Agrega tu clave de prueba de VEX Pay antes de activar el proveedor."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/payment_provider.py:0
+msgid "VEX Pay has no key for this mode. Add it in the provider's settings."
+msgstr "VEX Pay no tiene una clave para este modo. Agrégala en la configuración del proveedor."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/payment_provider.py:0
+msgid "VEX Pay could not be reached to check the key. Try again in a few minutes."
+msgstr "No pudimos comunicarnos con VEX Pay para revisar la clave. Inténtalo de nuevo en unos minutos."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/payment_provider.py:0
+msgid ""
+"Not registered: %s is not reachable from the internet. Payments are still "
+"checked every 10 minutes."
+msgstr ""
+"Sin registrar: %s no se puede alcanzar desde internet. Igual revisamos los "
+"pagos cada 10 minutos."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/payment_provider.py:0
+msgid "Registered: %s"
+msgstr "Registrado: %s"
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/payment_provider.py:0
+msgid "VEX Pay could not register the notifications URL. Try again in a few minutes."
+msgstr "VEX Pay no pudo registrar la URL de notificaciones. Inténtalo de nuevo en unos minutos."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/vexpay_transaction.py:0
+msgid "VEX Pay takes payments in USD or VES only."
+msgstr "VEX Pay recibe pagos solo en USD o VES."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/vexpay_transaction.py:0
+msgid "This payment's reference (%(ref)s) is too long for VEX Pay. Pay fewer documents at once."
+msgstr "La referencia de este pago (%(ref)s) es demasiado larga para VEX Pay. Paga menos documentos a la vez."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/vexpay_transaction.py:0
+msgid "The payment was not completed in VEX Pay."
+msgstr "El pago no se completó en VEX Pay."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/vexpay_transaction.py:0
+msgid "VEX Pay received less than the amount due (received %s). The invoice stays unpaid."
+msgstr "VEX Pay recibió menos del monto a pagar (recibió %s). La factura sigue sin pagar."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/vexpay_transaction.py:0
+msgid "VEX Pay received less than the amount due. The invoice stays unpaid."
+msgstr "VEX Pay recibió menos del monto a pagar. La factura sigue sin pagar."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/vexpay_transaction.py:0
+msgid "Paid in VEX Pay after this transaction was canceled. Check it before refunding the customer."
+msgstr "Se pagó en VEX Pay después de que esta transacción se canceló. Revísala antes de devolverle el dinero al cliente."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/vexpay_transaction.py:0
+msgid "A refund of this payment is already in process in VEX Pay."
+msgstr "Ya hay una devolución de este pago en proceso en VEX Pay."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/vexpay_transaction.py:0
+msgid "Only paid VEX Pay payments can be refunded."
+msgstr "Solo puedes devolver pagos de VEX Pay que estén pagados."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/vexpay_transaction.py:0
+msgid "VEX Pay refunds the full payment only."
+msgstr "VEX Pay solo devuelve el pago completo."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/vexpay_transaction.py:0
+msgid ""
+"VEX Pay can't reverse this payment automatically. Make the refund to your customer "
+"by hand and record it in Odoo."
+msgstr ""
+"VEX Pay no puede reversar este pago automáticamente. Hazle la devolución a tu cliente "
+"por tu cuenta y regístrala en Odoo."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/vexpay_transaction.py:0
+msgid ""
+"VEX Pay couldn't reverse this payment (%s). Make the refund to your customer by hand "
+"and record it in Odoo."
+msgstr ""
+"VEX Pay no pudo reversar este pago (%s). Hazle la devolución a tu cliente por tu "
+"cuenta y regístrala en Odoo."
+
+#. module: payment_vexpay
+#. odoo-python
+#: code:addons/payment_vexpay/models/vexpay_transaction.py:0
+msgid "VEX Pay is processing the refund."
+msgstr "VEX Pay está procesando la devolución."
