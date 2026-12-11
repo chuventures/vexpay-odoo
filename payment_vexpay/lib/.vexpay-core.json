@@ -1,0 +1,7 @@
+{
+  "language": "python",
+  "coreVersion": "1.0.0",
+  "files": [
+    "vexpay_core.py"
+  ]
+}
