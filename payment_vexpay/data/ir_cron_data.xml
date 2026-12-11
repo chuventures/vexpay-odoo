@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Safety net behind VEX Pay's webhooks (design D5): pending transactions quiet for 10 minutes
+         are re-read from VEX Pay, 50 per run. -->
+    <record id="ir_cron_vexpay_sync" model="ir.cron">
+        <field name="name">VEX Pay: re-check pending payments</field>
+        <field name="model_id" ref="payment.model_payment_transaction"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_vexpay_sync()</field>
+        <field name="user_id" ref="base.user_root"/>
+        <field name="interval_number">10</field>
+        <field name="interval_type">minutes</field>
+        <field name="active" eval="True"/>
+    </record>
+
+</odoo>
