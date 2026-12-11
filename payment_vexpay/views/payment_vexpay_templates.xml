@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- VEX Pay's hosted checkout URL is unique per payment; its query goes as hidden inputs
+         because a GET form drops the action's own query. -->
+    <template id="redirect_form">
+        <form t-att-action="api_url" method="get">
+            <t t-foreach="url_params" t-as="param">
+                <input type="hidden" t-att-name="param" t-att-value="url_params[param]"/>
+            </t>
+        </form>
+    </template>
+
+</odoo>
